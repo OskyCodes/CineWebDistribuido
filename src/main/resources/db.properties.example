@@ -1,0 +1,20 @@
+# Copia este archivo como "db.properties" (en esta misma carpeta) y pon tus datos.
+# db.properties NO se sube a GitHub; este .example sí, como plantilla.
+
+centro.host=127.0.0.1
+centro.port=3307
+centro.database=cine_centro
+centro.user=root
+centro.password=TU_CONTRASENA
+
+norte.host=127.0.0.1
+norte.port=3306
+norte.database=cine_norte
+norte.user=root
+norte.password=TU_CONTRASENA
+
+sur.host=TU_ENDPOINT.rds.amazonaws.com
+sur.port=3306
+sur.database=cine_sur
+sur.user=admin
+sur.password=TU_CONTRASENA

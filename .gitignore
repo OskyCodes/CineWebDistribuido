@@ -1,0 +1,8 @@
+# Contraseñas de las bases (usa db.properties.example como plantilla)
+src/main/resources/db.properties
+
+# Archivos compilados / del IDE
+target/
+nbproject/private/
+*.class
+.DS_Store
